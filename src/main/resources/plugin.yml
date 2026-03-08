@@ -1,0 +1,10 @@
+name: TransferPacketTest
+description: send to a specific server using lunarclient packet
+version: 1.0-SNAPSHOT
+main: it.dbruni.lunar.TransferTest
+commands:
+  transfer:
+    aliases:
+      - trans
+      - connect
+    description: "Usage /trans [host:port]"
